@@ -1,0 +1,11 @@
+# Python environment files
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+
+# Streamlit and development system files
+.streamlit/
+.DS_Store
+*.log
